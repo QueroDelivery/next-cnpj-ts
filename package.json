@@ -1,5 +1,5 @@
 {
-  "name": "next-cnpj",
+  "name": "@querodelivery/next-cnpj",
   "version": "1.0.0",
   "description": "Node.js library for robust CNPJ validation with support for the new alphanumeric format according to NTC 2025.001",
   "main": "dist/index.js",
@@ -28,11 +28,11 @@
     "document",
     "typescript"
   ],
-  "author": "WhiteBeard IT",
+  "author": "Quero Delivery",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/whitebeardit/next-cnpj-ts.git"
+    "url": "git@github.com:QueroDelivery/next-cnpj-ts.git"
   },
   "engines": {
     "node": ">=12.0.0"
