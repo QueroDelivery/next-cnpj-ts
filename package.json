@@ -1,6 +1,6 @@
 {
   "name": "@querodelivery/next-cnpj",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Node.js library for robust CNPJ validation with support for the new alphanumeric format according to NTC 2025.001",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
