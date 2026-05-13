@@ -28,13 +28,13 @@ The **next-cnpj** library provides complete CNPJ (Cadastro Nacional da Pessoa Ju
 Install the package via npm:
 
 ```bash
-npm install next-cnpj
+npm install @querodelivery/next-cnpj
 ```
 
 Or via yarn:
 
 ```bash
-yarn add next-cnpj
+yarn add @querodelivery/next-cnpj
 ```
 
 ## 📖 Basic Usage
